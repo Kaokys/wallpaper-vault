@@ -14,3 +14,7 @@ Upload a JPG, PNG, WebP, AVIF, or GIF to the wallpapers folder on main. Subfolde
 The thumbnails folder contains smaller WebP previews. A preview mirrors its original path under wallpapers and appends .webp to the full filename. For example, wallpapers/blue-hour.jpg uses thumbnails/blue-hour.jpg.webp. Arklogs falls back to the original when a preview is missing.
 
 GitHub Actions automatically updates colors.json when wallpapers change. Arklogs reads these tags after the workflow finishes. Each wallpaper may match multiple colors.
+
+## Blapples collection
+
+The 30 wallpapers in [wallpapers/blapples](./wallpapers/blapples) were randomly selected from the [Blapples wallpaper collection](https://github.com/Blapples/wallpapers/tree/058f235c1406d66517141cca1ace9ed54459b3fc). Their original image bytes and filenames were preserved where the filesystem permits.
