@@ -12,3 +12,5 @@ This is a curated collection. Original artists and rights holders retain their r
 Upload a JPG, PNG, WebP, AVIF, or GIF to the wallpapers folder on main. Subfolders work too. Arklogs reads the collection from GitHub when the gallery opens. GitHub may take a short time to refresh.
 
 The thumbnails folder contains smaller WebP previews. A preview mirrors its original path under wallpapers and appends .webp to the full filename. For example, wallpapers/blue-hour.jpg uses thumbnails/blue-hour.jpg.webp. Arklogs falls back to the original when a preview is missing.
+
+GitHub Actions automatically updates colors.json when wallpapers change. Arklogs reads these tags after the workflow finishes. Each wallpaper may match multiple colors.
